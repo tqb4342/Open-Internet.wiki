@@ -81,3 +81,5 @@
 ![clasha-start](https://picx.zhimg.com/80/v2-9ea5569b6712992d66cd175a5cef05ca_720w.png)
 
 如果需要切换节点，请点开第二个 **代理** 选项即可。
+
+之后便可以自由的访问Google、Twitter、Instagram、Youtube、Netflix、ChatGPT等等这些优秀平台了。
